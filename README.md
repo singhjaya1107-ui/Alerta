@@ -1,4 +1,4 @@
-# 🚗 Drowsiness Detection System
+# 🚗 Alerta
 
 A real-time driver drowsiness and distraction detection system built with Python, OpenCV, and MediaPipe.
 The system continuously monitors a driver’s facial landmarks to detect early signs of fatigue or distraction and sends real-time alerts to a Firebase-powered dashboard.
@@ -17,7 +17,7 @@ The system continuously monitors a driver’s facial landmarks to detect early s
 ### 1️⃣ Clone this repository
 ```bash
 git clone <your-repository-url>
-cd DriverDrowsiness
+cd Alerta
 ```
 
 ### 2️⃣ Set up a Virtual Environment (Recommended on macOS)
